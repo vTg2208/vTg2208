@@ -65,12 +65,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vTg2208&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-## Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/vTg2208/vTg2208/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
 ## Let's Collaborate
 
 I'm interested in:
