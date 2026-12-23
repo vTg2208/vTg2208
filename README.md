@@ -1,9 +1,3 @@
- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vtg2208/vtg2208/gitascii/profiles/default/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vtg2208/vtg2208/gitascii/profiles/default/light.svg">
-  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/vtg2208/vtg2208/gitascii/profiles/default/dark.svg" width="100%">
-</picture>
-
 <h1 align="center">Hey, I'm Vishnu Vardhan 👋</h1>
 
 <h3 align="center">Student | Developer | Problem Solver</h3>
